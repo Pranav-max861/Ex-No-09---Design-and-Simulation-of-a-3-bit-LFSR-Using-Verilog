@@ -133,7 +133,7 @@ endmodule
 ## Simulation Results
 
 ### Simulation Waveforms
-//Attach simulation waveform here
+<img width="1919" height="1199" alt="image" src="https://github.com/user-attachments/assets/bcb6b9e2-07b4-4026-abd2-5605542c41fa" />
 
 
 
